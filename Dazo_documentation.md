@@ -17,7 +17,7 @@
 - [11. Testing checklist](#11-testing-checklist)
 - [12. Security and verification notes](#12-security-and-verification-notes)
 - [13. Conclusion](#13-conclusion)
-- [14. GitHub submission](#14-github-submission)
+
 
 ## 1. Project overview
 
