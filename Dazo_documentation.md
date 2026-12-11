@@ -1028,16 +1028,6 @@ MovieHub REST API provides a modular backend for managing movies, genres, direct
 
 ## 14. GitHub submission
 
-### Part B — GitHub documentation and project submission (30 points)
-
-| Requirement | Points | Evidence / action |
-|---|---:|---|
-| Complete Express REST API source code | 5 | Upload source folders, server.js, testFirestore.js, package.json and package-lock.json to GitHub. |
-| README.md overview, technologies and structure | 5 | Sections 1–3. |
-| Installation, dependencies, environment and setup | 5 | Section 5 and package.json. |
-| All endpoints, methods, authentication and sample requests/responses | 10 | Sections 6–8 and 10. |
-| Exclude sensitive credentials and submit repository link | 5 | Follow the steps below; submit the actual repository URL. |
-| Total | 30 | |
 
 ### Prepare the repository
 
