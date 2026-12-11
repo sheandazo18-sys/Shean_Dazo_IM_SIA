@@ -1026,8 +1026,6 @@ This document is based on static inspection of the supplied `IM_SIA_DAZO (2).zip
 
 MovieHub REST API provides a modular backend for managing movies, genres, directors, actors, cast relationships and reviews in the existing Firebase database. Its route, controller, schema and authentication layers support CRUD demonstrations, reference validation and ownership-based access control using Postman.
 
-## 14. GitHub submission
-
 
 ### Prepare the repository
 
